@@ -508,7 +508,8 @@
             <tr><td>22</td><td style="text-align: left;">Intern-Decision-4B</td><td>64.95</td><td>60.20</td><td>70.92</td><td>0.04</td><td>0.43</td></tr>
             <tr><td>23</td><td style="text-align: left;">Jev-1.14</td><td>71.39</td><td>65.14</td><td>79.31</td><td>0.04</td><td>0.37</td></tr>
             <tr><td>24</td><td style="text-align: left;"><b>Radev-0.8B (ours)</b></td><td>88.20</td><td>66.59</td><td>85.48</td><td>0.01</td><td>0.17</td></tr>
-            <tr><td>25</td><td style="text-align: left;"><b>Radev-2B (ours)</b></td><td><b>90.08</b></td><td><b>71.79</b></td><td><b>87.79</b></td><td><b>0.01</b></td><td><b>0.15</b></td></tr>
+            <tr><td>25</td><td style="text-align: left;"><b>Radev-2B (ours)</b></td><td>90.08</td><td>71.79</td><td>87.79</td><td>0.01</td><td>0.15</td></tr>
+            <tr><td>26</td><td style="text-align: left;"><b>Radev-4B (ours)</b></td><td><b>90.50</b></td><td><b>89.74</b></td><td><b>96.45</b></td><td><b>0.01</b></td><td><b>0.14</b></td></tr>
             </tbody>
           </table>
           </div>
@@ -551,7 +552,8 @@
             <tr><td style="text-align: left;">Intern-Decision-4B</td><td>45.49</td><td>57.37</td><td>65.17</td><td><b>0.02</b></td><td>0.68</td></tr>
             <tr><td style="text-align: left;">Jev-1.14</td><td>50.99</td><td>58.52</td><td>71.78</td><td>0.02</td><td>0.63</td></tr>
             <tr><td style="text-align: left;"><b>Radev-0.8B (ours)</b></td><td>68.61</td><td>57.73</td><td>78.19</td><td>0.02</td><td>0.44</td></tr>
-            <tr><td style="text-align: left;"><b>Radev-2B (ours)</b></td><td><b>71.33</b></td><td>62.06</td><td><b>81.91</b></td><td>0.02</td><td><b>0.41</b></td></tr>
+            <tr><td style="text-align: left;"><b>Radev-2B (ours)</b></td><td>71.33</td><td>62.06</td><td>81.91</td><td>0.02</td><td>0.41</td></tr>
+            <tr><td style="text-align: left;"><b>Radev-4B (ours)</b></td><td><b>71.14</b></td><td>43.63</td><td>-</td><td>0.02</td><td>0.41</td></tr>
             </tbody>
           </table>
           </div>
@@ -595,6 +597,7 @@
             <tr><td style="text-align: left;">Jev-1.14</td><td>0.60</td><td>0.12</td><td>0.36</td><td>0.21</td><td>0.79</td></tr>
             <tr><td style="text-align: left;"><b>Radev-0.8B (ours)</b></td><td>0.40</td><td>0.06</td><td>0.53</td><td>0.03</td><td>0.42</td></tr>
             <tr><td style="text-align: left;"><b>Radev-2B (ours)</b></td><td><b>0.39</b></td><td><b>0.06</b></td><td><b>0.54</b></td><td><b>0.02</b></td><td><b>0.41</b></td></tr>
+            <tr><td style="text-align: left;"><b>Radev-4B (ours)</b></td><td>0.39</td><td>0.06</td><td>0.50</td><td>0.02</td><td>0.41</td></tr>
             </tbody>
           </table>
           </div>
@@ -633,6 +636,60 @@
             <tr><td style="text-align: left;">Jev-1.14</td><td>62.90</td><td>71.70</td><td>53.30</td><td>67.90</td><td>0.504</td><td>0.122</td></tr>
             <tr><td style="text-align: left;"><b>Radev-0.8B (ours)</b></td><td>69.96</td><td>72.89</td><td>65.79</td><td>72.31</td><td>0.279</td><td>0.032</td></tr>
             <tr><td style="text-align: left;"><b>Radev-2B (ours)</b></td><td><b>72.72</b></td><td><b>77.61</b></td><td><b>69.29</b></td><td><b>75.16</b></td><td><b>0.234</b></td><td><b>0.028</b></td></tr>
+            </tbody>
+          </table>
+          </div>
+
+          <h3 class="title is-4" style="margin-top: 30px;">Hard Subset Analysis (IID vs OOD)</h3>
+          <div class="leaderboard-container">
+          <p class="mt-3" style="font-size: 0.95em; color: #555;">100 hard cases: IID (1364 questions) vs OOD (672 questions). Score MAE: <span style="color: red;">↓ Lower is Better</span>.</p>
+          <table class="js-sort-table leaderboard-table" id="results-hard" data-default-sort="1:desc">
+            <thead>
+              <tr>
+                <th style="vertical-align: middle; width: 50px;" data-column-index="0"><strong>#</strong></th>
+                <th style="vertical-align: middle; width: 180px;" data-column-index="1"><strong>Model</strong></th>
+                <th style="vertical-align: middle; width: 80px;" colspan="3"><strong>IID (100 cases, 1364 questions)</strong></th>
+                <th style="vertical-align: middle; width: 80px;" data-column-index="5"><strong>Score MAE <span style="color: red;font-size:0.8em">↓</span></strong></th>
+                <th style="vertical-align: middle; width: 80px;" colspan="3"><strong>OOD (100 cases, 672 questions)</strong></th>
+                <th style="vertical-align: middle; width: 80px;" data-column-index="9"><strong>Score MAE <span style="color: red;font-size:0.8em">↓</span></strong></th>
+              </tr>
+              <tr>
+                <th class="no-sort"></th>
+                <th class="no-sort"></th>
+                <th style="width: 70px;" data-column-index="2"><strong>Noul <span style="color: green;font-size:0.8em">↑</span></strong></th>
+                <th style="width: 70px;" data-column-index="3"><strong>Choice <span style="color: green;font-size:0.8em">↑</span></strong></th>
+                <th style="width: 70px;" data-column-index="4"><strong>Score <span style="color: green;font-size:0.8em">↑</span></strong></th>
+                <th class="no-sort"></th>
+                <th style="width: 70px;" data-column-index="6"><strong>Noul <span style="color: green;font-size:0.8em">↑</span></strong></th>
+                <th style="width: 70px;" data-column-index="7"><strong>Choice <span style="color: green;font-size:0.8em">↑</span></strong></th>
+                <th style="width: 70px;" data-column-index="8"><strong>Case <span style="color: green;font-size:0.8em">↑</span></strong></th>
+                <th class="no-sort"></th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr><td>1</td><td style="text-align: left;"><b>Radev-4B (ours)</b></td><td>89.1</td><td>67.4</td><td>73.4</td><td><b>0.30</b></td><td>66.4</td><td>63.3</td><td>15.0</td><td><b>0.17</b></td></tr>
+            <tr><td>2</td><td style="text-align: left;"><b>Radev-2B (ours)</b></td><td>88.8</td><td><b>69.1</b></td><td>69.5</td><td>0.35</td><td><b>68.3</b></td><td>61.7</td><td>14.0</td><td>0.43</td></tr>
+            <tr><td>3</td><td style="text-align: left;"><b>Radev-0.8B (ours)</b></td><td>88.6</td><td>68.8</td><td>68.8</td><td>0.37</td><td>64.3</td><td>60.2</td><td>12.0</td><td>0.30</td></tr>
+            <tr><td>4</td><td style="text-align: left;">GPT-6.3 Astra</td><td>85.1</td><td>64.6</td><td>49.2</td><td>0.52</td><td>79.1</td><td><b>65.5</b></td><td>13.0</td><td>0.40</td></tr>
+            <tr><td>5</td><td style="text-align: left;">Jev-1.14</td><td>70.2</td><td>47.6</td><td>25.0</td><td>0.97</td><td>56.6</td><td>48.9</td><td>2.0</td><td>1.07</td></tr>
+            <tr><td>6</td><td style="text-align: left;">GPT-5.4</td><td>68.6</td><td>44.2</td><td>35.2</td><td>0.73</td><td>61.6</td><td>35.6</td><td>2.0</td><td>0.83</td></tr>
+            <tr><td>7</td><td style="text-align: left;">ClinFusion-8B</td><td>67.5</td><td>38.0</td><td>21.1</td><td>1.17</td><td>54.2</td><td>50.0</td><td>4.0</td><td>1.40</td></tr>
+            <tr><td>8</td><td style="text-align: left;">Intern-Decision-4B</td><td>59.6</td><td>37.7</td><td>25.0</td><td>0.90</td><td>56.3</td><td>45.8</td><td>5.0</td><td>0.90</td></tr>
+            <tr><td>9</td><td style="text-align: left;">Hulu-med-7B</td><td>62.1</td><td>31.4</td><td>9.4</td><td>1.42</td><td>59.5</td><td>24.2</td><td>0.0</td><td>1.50</td></tr>
+            <tr><td>10</td><td style="text-align: left;">HealthGPT-Pro-8B</td><td>58.0</td><td>34.6</td><td>26.6</td><td>1.09</td><td>50.3</td><td>28.4</td><td>0.0</td><td>1.20</td></tr>
+            <tr><td>11</td><td style="text-align: left;">Merlin</td><td>62.2</td><td>28.6</td><td>14.8</td><td>1.22</td><td>55.6</td><td>10.6</td><td>0.0</td><td>1.07</td></tr>
+            <tr><td>12</td><td style="text-align: left;">Med3DVLM</td><td>62.1</td><td>27.5</td><td>25.8</td><td>0.97</td><td>51.3</td><td>14.8</td><td>0.0</td><td>1.13</td></tr>
+            <tr><td>13</td><td style="text-align: left;">RadFM</td><td>53.0</td><td>31.7</td><td>25.8</td><td>1.04</td><td>49.2</td><td>46.6</td><td>2.0</td><td>0.73</td></tr>
+            <tr><td>14</td><td style="text-align: left;">OmniMed-Jev</td><td>52.7</td><td>32.0</td><td>10.2</td><td>1.45</td><td>55.3</td><td>44.7</td><td>6.0</td><td>1.07</td></tr>
+            <tr><td>15</td><td style="text-align: left;">MedGemma-1.5-4B</td><td>47.3</td><td>36.3</td><td>22.7</td><td>1.00</td><td>44.7</td><td>36.7</td><td>0.0</td><td>0.97</td></tr>
+            <tr><td>16</td><td style="text-align: left;">Qwen3.5-9B</td><td>52.7</td><td>26.3</td><td>10.2</td><td>1.27</td><td>52.6</td><td>23.5</td><td>0.0</td><td>1.43</td></tr>
+            <tr><td>17</td><td style="text-align: left;">HealthGPT-M3</td><td>49.9</td><td>27.8</td><td>17.2</td><td>1.22</td><td>44.2</td><td>26.9</td><td>1.0</td><td>1.40</td></tr>
+            <tr><td>18</td><td style="text-align: left;">OmniCT-7B</td><td>50.7</td><td>21.0</td><td>21.1</td><td>0.89</td><td>45.0</td><td>12.9</td><td>0.0</td><td>1.07</td></tr>
+            <tr><td>19</td><td style="text-align: left;">CT-Chat</td><td>46.7</td><td>24.9</td><td>20.3</td><td>0.91</td><td>44.7</td><td>11.4</td><td>0.0</td><td>1.83</td></tr>
+            <tr><td>20</td><td style="text-align: left;">M3D-Llama2-7B</td><td>55.6</td><td>13.3</td><td>17.2</td><td>1.02</td><td>43.4</td><td>19.7</td><td>0.0</td><td>1.20</td></tr>
+            <tr><td>21</td><td style="text-align: left;">InternVL3.5-8B</td><td>48.6</td><td>19.8</td><td>43.8</td><td>0.81</td><td>45.0</td><td>22.7</td><td>0.0</td><td>1.07</td></tr>
+            <tr><td>22</td><td style="text-align: left;">MedGemma-2-E4B</td><td>48.1</td><td>19.3</td><td>26.6</td><td>0.94</td><td>53.4</td><td>30.7</td><td>0.0</td><td>1.07</td></tr>
+            <tr><td>23</td><td style="text-align: left;">LLaVA-Med-7B</td><td>47.3</td><td>13.3</td><td>8.6</td><td>2.16</td><td>39.9</td><td>20.5</td><td>0.0</td><td>1.17</td></tr>
             </tbody>
           </table>
           </div>
