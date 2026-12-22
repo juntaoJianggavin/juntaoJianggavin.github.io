@@ -450,7 +450,7 @@
             <strong><em>(a)</em></strong> The Organ-Grounded Visual Encoder uses organ masks and learned mask queries to extract 3D organ tokens.
             Question-selected organ tokens attend to 2D slice features within their anatomical bounds. The language backbone and candidate
             scoring head predict an answer distribution in a single forward pass.
-            <strong><em>(b)</em></strong> Training proceeds through projector–evidence alignment, verdict fine-tuning, and Counterfactual-Calibrated Training (CCT).
+            <strong><em>(b)</em></strong> Training proceeds through projector-evidence alignment, verdict fine-tuning, and Counterfactual-Calibrated Training (CCT).
             <strong><em>(c)</em></strong> CCT constructs factual, target-ablated, control-ablated, and evidence-blind views by intervening on visual features.
             The first three views receive task supervision, while the evidence-blind view receives a confidence-margin penalty.
           </p>
@@ -492,7 +492,7 @@
             <span style="color: green;">↑ Higher is Better</span> <span style="color: red;">↓ Lower is Better)</span>
             <strong>Bold</strong> = best in column; <u>underline</u> = runner-up. OOD labels never enter fitting or model selection.</p>
 
-          <h3 class="title is-4" style="margin-top: 30px;">CT-Verdict-IID — binary findings (Noul)</h3>
+          <h3 class="title is-4" style="margin-top: 30px;">CT-Verdict-IID: binary findings (Noul)</h3>
           <div class="leaderboard-container">
           <table class="js-sort-table leaderboard-table" id="results-iid-noul">
             <thead>
@@ -544,7 +544,7 @@
           </table>
           </div>
 
-          <h3 class="title is-4" style="margin-top: 30px;">CT-Verdict-IID — multiple choice (Choice)</h3>
+          <h3 class="title is-4" style="margin-top: 30px;">CT-Verdict-IID: multiple choice (Choice)</h3>
           <div class="leaderboard-container">
           <table class="js-sort-table leaderboard-table" id="results-iid-choice" data-default-sort="1:desc">
             <thead>
@@ -595,7 +595,7 @@
           </table>
           </div>
 
-          <h3 class="title is-4" style="margin-top: 30px;">CT-Verdict-IID — ordinal severity (Score)</h3>
+          <h3 class="title is-4" style="margin-top: 30px;">CT-Verdict-IID: ordinal severity (Score)</h3>
           <div class="leaderboard-container">
           <table class="js-sort-table leaderboard-table" id="results-iid-score" data-default-sort="1:asc">
             <thead>
